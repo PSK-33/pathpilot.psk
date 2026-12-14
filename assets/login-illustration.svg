@@ -1,0 +1,92 @@
+<svg width="460" height="360" viewBox="0 0 460 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background shelves -->
+  <rect x="92" y="34" width="166" height="4" rx="2" fill="#ECEEF3"/>
+  <rect x="92" y="84" width="166" height="4" rx="2" fill="#ECEEF3"/>
+  <rect x="92" y="134" width="166" height="4" rx="2" fill="#ECEEF3"/>
+  <!-- Shelf frames & decor -->
+  <rect x="108" y="8" width="24" height="20" rx="2" fill="#E5E8F0"/>
+  <rect x="112" y="12" width="16" height="12" fill="#F4F6FA"/>
+  <rect x="220" y="8" width="24" height="20" rx="2" fill="#E5E8F0"/>
+  <rect x="224" y="12" width="16" height="12" fill="#F4F6FA"/>
+  <polygon points="168,34 182,8 190,20 198,12 194,34" fill="#E6E9F2"/>
+  <!-- Books on shelf 2 -->
+  <rect x="130" y="54" width="8" height="30" rx="1" fill="#DDE1EC"/>
+  <rect x="140" y="58" width="8" height="26" rx="1" fill="#E8EBF3"/>
+  <rect x="150" y="52" width="8" height="32" rx="1" transform="rotate(-12 150 52)" fill="#D8DCE8"/>
+  <circle cx="232" cy="70" r="10" fill="#E5E8F0"/>
+  <!-- Books on shelf 3 -->
+  <rect x="116" y="104" width="8" height="30" rx="1" fill="#E5E8F0"/>
+  <rect x="126" y="108" width="8" height="26" rx="1" fill="#DDE1EC"/>
+  <rect x="190" y="106" width="8" height="28" rx="1" fill="#E5E8F0"/>
+  <circle cx="222" cy="119" r="12" stroke="#E2E5EE" stroke-width="3" fill="#F8F9FC"/>
+  <path d="M222 113V119L226 122" stroke="#C9CEDD" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Desk -->
+  <rect x="44" y="182" width="292" height="10" rx="3" fill="#ECEDF2"/>
+  <rect x="82" y="192" width="8" height="108" rx="2" fill="#E6E8EF"/>
+  <!-- Drawer cabinet -->
+  <rect x="262" y="192" width="70" height="108" rx="3" fill="#F2F3F7"/>
+  <rect x="270" y="200" width="54" height="20" rx="2" fill="#2F2E41"/>
+  <rect x="290" y="208" width="14" height="3" rx="1.5" fill="#F2F3F7"/>
+  <rect x="270" y="224" width="54" height="20" rx="2" fill="#2F2E41"/>
+  <rect x="290" y="232" width="14" height="3" rx="1.5" fill="#F2F3F7"/>
+  <rect x="270" y="248" width="54" height="20" rx="2" fill="#2F2E41"/>
+  <rect x="290" y="256" width="14" height="3" rx="1.5" fill="#F2F3F7"/>
+  <rect x="270" y="272" width="54" height="20" rx="2" fill="#2F2E41"/>
+  <rect x="290" y="280" width="14" height="3" rx="1.5" fill="#F2F3F7"/>
+
+  <!-- Small left desk plant -->
+  <path d="M72 172L66 156L74 162L78 150L82 162L90 156L84 172H72Z" fill="#6C63FF"/>
+  <rect x="70" y="170" width="16" height="12" rx="2" fill="#2F2E41"/>
+
+  <!-- Monitor -->
+  <rect x="168" y="168" width="24" height="14" fill="#D8DCE6"/>
+  <rect x="156" y="179" width="48" height="3" rx="1.5" fill="#C7CCD9"/>
+  <rect x="128" y="98" width="104" height="72" rx="4" fill="#2F2E41"/>
+  <rect x="134" y="104" width="92" height="58" rx="2" fill="#FFFFFF"/>
+  <!-- Monitor UI lines -->
+  <circle cx="152" cy="117" r="2.5" fill="#2F2E41"/>
+  <rect x="160" y="115" width="44" height="3.5" rx="1.75" fill="#2F2E41"/>
+  <circle cx="152" cy="127" r="2.5" fill="#2F2E41"/>
+  <rect x="160" y="125" width="38" height="3.5" rx="1.75" fill="#2F2E41"/>
+  <circle cx="152" cy="137" r="2.5" fill="#2F2E41"/>
+  <rect x="160" y="135" width="48" height="3.5" rx="1.75" fill="#2F2E41"/>
+  <circle cx="152" cy="147" r="2.5" fill="#2F2E41"/>
+  <rect x="160" y="145" width="32" height="3.5" rx="1.75" fill="#2F2E41"/>
+  <!-- Sticky note on monitor -->
+  <rect x="208" y="106" width="14" height="14" rx="1" fill="#6C63FF"/>
+
+  <!-- Clipboard on desk -->
+  <rect x="278" y="134" width="32" height="48" rx="3" fill="#ECEDF2"/>
+  <rect x="288" y="130" width="12" height="6" rx="2" fill="#D1D5E0"/>
+  <circle cx="285" cy="146" r="2" fill="#2F2E41"/>
+  <rect x="290" y="144.5" width="14" height="3" rx="1.5" fill="#2F2E41"/>
+  <circle cx="285" cy="156" r="2" fill="#2F2E41"/>
+  <rect x="290" y="154.5" width="14" height="3" rx="1.5" fill="#2F2E41"/>
+  <circle cx="285" cy="166" r="2" fill="#2F2E41"/>
+  <rect x="290" y="164.5" width="11" height="3" rx="1.5" fill="#2F2E41"/>
+
+  <!-- Person sitting at desk -->
+  <!-- Chair legs -->
+  <path d="M132 252L122 308" stroke="#2F2E41" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M148 254L142 314" stroke="#2F2E41" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M168 254L174 308" stroke="#2F2E41" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Person legs -->
+  <path d="M158 242L178 248L182 294H168L162 256" fill="#2F2E41"/>
+  <ellipse cx="177" cy="296" rx="9" ry="4.5" fill="#2F2E41"/>
+  <!-- Torso -->
+  <path d="M124 176C124 162 135 154 148 154C160 154 168 164 172 178L178 228H126L124 176Z" fill="#46496C"/>
+  <!-- Head & bun -->
+  <circle cx="136" cy="134" r="15" fill="#FFB8B8"/>
+  <path d="M121 132C121 121 129 114 140 116C149 118 152 126 149 133C144 128 134 127 125 135C122 136 121 134 121 132Z" fill="#2F2E41"/>
+  <circle cx="118" cy="122" r="8" fill="#2F2E41"/>
+  <!-- Purple chair seat/back -->
+  <path d="M104 202C102 195 109 191 117 195C130 202 146 218 172 222C184 224 190 232 186 242C182 252 164 256 142 253C118 249 108 222 104 202Z" fill="#6C63FF"/>
+
+  <!-- Tall purple plant on far right -->
+  <path d="M388 268V200" stroke="#2F2E41" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M402 268V192" stroke="#2F2E41" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M388 232C374 224 370 198 386 176C400 196 400 222 388 232Z" fill="#6C63FF"/>
+  <path d="M402 226C390 214 392 184 408 164C422 186 418 216 402 226Z" fill="#6C63FF"/>
+  <rect x="380" y="268" width="32" height="32" rx="2" fill="#2F2E41"/>
+</svg>

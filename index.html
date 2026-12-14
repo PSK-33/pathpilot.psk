@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080a22" />
+    <title>PathPilot — Your career, on purpose</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body class="theme-light">
+    <section class="login-screen" id="login-screen" aria-label="Admin sign in">
+      <div class="login-container">
+        <div class="login-illustration">
+          <img src="assets/login-illustration.svg" width="460" height="360" alt="Workspace desk illustration" />
+        </div>
+
+        <div class="login-panel">
+          <div class="login-brand">
+            <span class="brand-mark">
+              <img src="assets/739bc1e7cc133a46.svg" width="18" height="18" alt="" />
+            </span>
+            <span>PathPilot Admin</span>
+          </div>
+          <h1 class="login-title">Sign In</h1>
+          <p class="login-subtitle">Sign in with the admin credentials configured on this server.</p>
+
+          <form class="login-form" id="login-form" novalidate>
+            <div class="login-input-group">
+              <div class="login-field">
+                <label for="login-username">Username</label>
+                <input id="login-username" name="username" type="text" autocomplete="username" placeholder="Username" required maxlength="60" />
+              </div>
+              <div class="login-field">
+                <label for="login-password">Password</label>
+                <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Password" required maxlength="128" />
+              </div>
+            </div>
+
+            <div class="login-options">
+              <label class="remember-check">
+                <input id="login-remember" name="rememberMe" type="checkbox" checked />
+                <span>Remember me</span>
+              </label>
+            </div>
+
+            <div class="login-feedback hidden" id="login-feedback" role="alert"></div>
+
+            <button class="login-submit-btn" id="login-submit-btn" type="submit">Log In</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="app-shell hidden" id="app-shell">
+      <aside class="sidebar" id="sidebar-navigation" aria-label="Main navigation" aria-hidden="true">
+        <div class="sidebar-top">
+          <a class="brand" href="#overview" aria-label="PathPilot home">
+            <span class="brand-mark">
+              <img src="assets/739bc1e7cc133a46.svg" width="20" height="20" alt="" />
+            </span>
+            <span class="brand-name">PathPilot</span>
+          </a>
+
+          <div class="workspace-nav">
+            <div class="nav-label">WORKSPACE</div>
+            <nav class="nav-links" aria-label="Workspace views">
+              <a class="nav-link active" href="#overview" data-view="overview">
+                <span class="nav-icon-wrap">
+                  <img class="icon-active" src="assets/ffc6a0d6af6a5eab.svg" width="19" height="19" alt="" />
+                  <img class="icon-inactive" src="assets/51ce1957d0307acb.svg" width="19" height="19" alt="" />
+                </span>
+                <span>Overview</span>
+              </a>
+              <a class="nav-link" href="#career-goals" data-view="career-goals">
+                <span class="nav-icon-wrap">
+                  <img class="icon-active" src="assets/7abe5d61faa20eb9.svg" width="19" height="19" alt="" />
+                  <img class="icon-inactive" src="assets/1e0a99a0da5e75a1.svg" width="19" height="19" alt="" />
+                </span>
+                <span>Career goals</span>
+              </a>
+              <a class="nav-link" href="#tasks" data-view="tasks">
+                <span class="nav-icon-wrap">
+                  <img class="icon-active" src="assets/8c3e521ba51ef9cd.svg" width="19" height="19" alt="" />
+                  <img class="icon-inactive" src="assets/6382aa5c6efded0a.svg" width="19" height="19" alt="" />
+                </span>
+                <span>Tasks</span>
+              </a>
+              <a class="nav-link" href="#skills" data-view="skills">
+                <span class="nav-icon-wrap">
+                  <img class="icon-active" src="assets/4fbb1905150d504a.svg" width="19" height="19" alt="" />
+                  <img class="icon-inactive" src="assets/1627a11724ccd373.svg" width="19" height="19" alt="" />
+                </span>
+                <span>Skills</span>
+              </a>
+              <a class="nav-link" href="#progress" data-view="progress">
+                <span class="nav-icon-wrap">
+                  <img class="icon-active" src="assets/59bae0167f69061c.svg" width="19" height="19" alt="" />
+                  <img class="icon-inactive" src="assets/d16fd538835868f9.svg" width="19" height="19" alt="" />
+                </span>
+                <span>Progress</span>
+              </a>
+            </nav>
+          </div>
+          <div class="admin-nav-section">
+            <div class="admin-section-header">
+              <img class="admin-avatar-logo" src="assets/admin-avatar.svg" width="32" height="32" alt="Admin avatar" />
+              <div class="admin-header-copy">
+                <span class="admin-header-kicker">ADMIN</span>
+                <strong class="admin-header-name" id="sidebar-admin-name">admin</strong>
+              </div>
+            </div>
+            <nav class="nav-links" aria-label="Admin section">
+              <a class="nav-link" href="#my-grades" data-view="my-grades">
+                <span class="nav-icon-wrap">
+                  <img class="icon-active" src="assets/grades-active.svg" width="19" height="19" alt="" />
+                  <img class="icon-inactive" src="assets/grades-inactive.svg" width="19" height="19" alt="" />
+                </span>
+                <span>My Grades</span>
+              </a>
+              <a class="nav-link" href="#edit-profile" data-view="edit-profile">
+                <span class="nav-icon-wrap">
+                  <img class="icon-active" src="assets/profile-active.svg" width="19" height="19" alt="" />
+                  <img class="icon-inactive" src="assets/profile-inactive.svg" width="19" height="19" alt="" />
+                </span>
+                <span>Edit Profile</span>
+              </a>
+              <a class="nav-link" href="#assignments" data-view="assignments">
+                <span class="nav-icon-wrap">
+                  <img class="icon-active" src="assets/assignments-active.svg" width="19" height="19" alt="" />
+                  <img class="icon-inactive" src="assets/assignments-inactive.svg" width="19" height="19" alt="" />
+                </span>
+                <span>Assignments</span>
+              </a>
+              <a class="nav-link" href="#financial-services" data-view="financial-services">
+                <span class="nav-icon-wrap">
+                  <img class="icon-active" src="assets/finance-active.svg" width="19" height="19" alt="" />
+                  <img class="icon-inactive" src="assets/finance-inactive.svg" width="19" height="19" alt="" />
+                </span>
+                <span>Financial Services</span>
+              </a>
+            </nav>
+          </div>
+        </div>
+
+        <div class="sidebar-footer">
+          <button class="reminders-row" id="reminders-toggle" type="button" role="switch" aria-checked="true">
+            <img src="assets/2939eccf8ca81f8a.svg" width="16" height="16" alt="" />
+            <span class="reminders-label">Reminders</span>
+            <span class="switch-img-wrap">
+              <img class="switch-on" src="assets/b3d679d733d1c3bb.svg" width="34" height="20" alt="" />
+              <img class="switch-off" src="assets/7b84a84fa622b141.svg" width="34" height="20" alt="" />
+            </span>
+          </button>
+          <label class="footer-kicker" for="sidebar-month-select">PLANNER MONTH</label>
+          <select class="sidebar-month-select" id="sidebar-month-select" aria-label="Select planner month"></select>
+          <div class="admin-footer-row">
+            <span class="admin-badge" id="admin-username-label">admin</span>
+            <button class="signout-btn" id="signout-button" type="button">Sign out</button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" type="button"
+            aria-label="Open navigation" aria-controls="sidebar-navigation" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+          <strong class="topbar-title" id="page-title">Overview</strong>
+          <button class="profile-button" id="profile-button" type="button" aria-label="Open profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="3.25" />
+              <path d="M5.5 19c.9-3.1 3.2-4.7 6.5-4.7s5.6 1.6 6.5 4.7" />
+              <circle cx="12" cy="12" r="10" />
+            </svg>
+          </button>
+        </header>
+
+        <div class="page-content" id="view-root" aria-live="polite"></div>
+      </main>
+    </div>
+
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <div class="floating-shortcuts hidden" id="floating-shortcuts" aria-label="Quick actions">
+      <button class="help-shortcut" id="help-button" type="button" aria-label="Help and AI career coach">
+        <img src="assets/02c921ef1c525a77.svg" width="18" height="18" alt="" />
+      </button>
+      <button class="quick-capture-shortcut" id="quick-capture-button" type="button">
+        <img src="assets/aded08e7226ee599.svg" width="16" height="16" alt="" />
+        <span>Quick capture</span>
+      </button>
+    </div>
+
+    <!-- Create / Edit Goal Dialog -->
+    <dialog class="app-dialog" id="goal-dialog">
+      <form method="dialog" class="dialog-close-form">
+        <button class="dialog-close" aria-label="Close dialog">×</button>
+      </form>
+      <div class="dialog-kicker" id="goal-dialog-kicker">CAREER PLANNER</div>
+      <h2 id="goal-dialog-title">Create a career goal</h2>
+      <p class="dialog-copy" id="goal-dialog-copy">Turn the role you’re aiming for into clear milestones.</p>
+      <form id="goal-form">
+        <label for="goal-title">Goal title</label>
+        <input id="goal-title" name="title" placeholder="e.g. Become a front-end developer" required maxlength="80" />
+        <label for="goal-description">Short summary</label>
+        <input id="goal-description" name="description" placeholder="e.g. Build a portfolio and get ready for junior roles." maxlength="140" />
+        <div class="dialog-row">
+          <div>
+            <label for="goal-category">Category</label>
+            <select id="goal-category" name="category">
+              <option value="CAREER EXPLORATION">Career exploration</option>
+              <option value="JOB READINESS">Job readiness</option>
+              <option value="TECHNICAL FOCUS">Technical focus</option>
+              <option value="PORTFOLIO">Portfolio</option>
+            </select>
+          </div>
+          <div>
+            <label for="goal-date">Target date</label>
+            <input id="goal-date" name="date" type="date" />
+          </div>
+        </div>
+        <div class="dialog-actions">
+          <button class="btn-secondary" type="button" data-close-dialog>Cancel</button>
+          <button class="btn-gradient" id="goal-submit-button" type="submit">Create goal →</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Goal Detail / Milestones Dialog -->
+    <dialog class="app-dialog app-dialog-wide" id="goal-detail-dialog">
+      <form method="dialog" class="dialog-close-form">
+        <button class="dialog-close" aria-label="Close dialog">×</button>
+      </form>
+      <div class="dialog-kicker" id="detail-kicker">PRIMARY GOAL</div>
+      <h2 id="detail-title">Goal title</h2>
+      <p class="dialog-copy" id="detail-description"></p>
+      <div class="detail-meta" id="detail-meta"></div>
+      <div class="detail-milestones" id="detail-milestones"></div>
+      <form id="milestone-inline-form" class="inline-add-form">
+        <input id="milestone-inline-input" name="title" placeholder="Add a new milestone…" required maxlength="100" />
+        <button class="btn-gradient btn-compact" type="submit">Add milestone</button>
+      </form>
+      <div class="dialog-actions dialog-actions-split">
+        <div class="dialog-left-actions">
+          <button class="btn-secondary" id="detail-edit-btn" type="button">Edit goal</button>
+          <button class="btn-danger" id="detail-delete-btn" type="button">Delete goal</button>
+        </div>
+        <button class="btn-secondary" type="button" data-close-dialog>Done</button>
+      </div>
+    </dialog>
+
+    <!-- Add Task Dialog -->
+    <dialog class="app-dialog" id="task-dialog">
+      <form method="dialog" class="dialog-close-form">
+        <button class="dialog-close" aria-label="Close dialog">×</button>
+      </form>
+      <div class="dialog-kicker">TASK PLANNER</div>
+      <h2>New task</h2>
+      <p class="dialog-copy">Add a step and connect it to one of your career goals.</p>
+      <form id="task-form">
+        <label for="task-title">Task</label>
+        <input id="task-title" name="title" placeholder="e.g. Sketch portfolio homepage" required maxlength="100" />
+        <label for="task-goal">Career goal</label>
+        <select id="task-goal" name="goalId"></select>
+        <div class="dialog-row">
+          <div>
+            <label for="task-due">Due date</label>
+            <input id="task-due" name="dueDate" type="date" />
+          </div>
+          <div>
+            <label for="task-status">Status</label>
+            <select id="task-status" name="status">
+              <option value="todo">To do</option>
+              <option value="in_progress">In progress</option>
+              <option value="done">Done</option>
+            </select>
+          </div>
+        </div>
+        <label for="task-priority">Priority</label>
+        <select id="task-priority" name="priority">
+          <option value="Normal">Normal</option>
+          <option value="High">High</option>
+        </select>
+        <div class="dialog-actions">
+          <button class="btn-secondary" type="button" data-close-dialog>Cancel</button>
+          <button class="btn-gradient" type="submit">Add task →</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Add / Edit Skill Dialog -->
+    <dialog class="app-dialog" id="skill-dialog">
+      <form method="dialog" class="dialog-close-form">
+        <button class="dialog-close" aria-label="Close dialog">×</button>
+      </form>
+      <div class="dialog-kicker">LEARNING PLAN</div>
+      <h2 id="skill-dialog-title">Add skill</h2>
+      <p class="dialog-copy">Track what you’re learning and choose what to practice next.</p>
+      <form id="skill-form">
+        <label for="skill-name">Skill name</label>
+        <input id="skill-name" name="name" placeholder="e.g. HTML & CSS" required maxlength="60" />
+        <div class="dialog-row">
+          <div>
+            <label for="skill-category">Category</label>
+            <select id="skill-category" name="category">
+              <option value="Technical">Technical</option>
+              <option value="Design">Design</option>
+              <option value="Communication">Communication</option>
+            </select>
+          </div>
+          <div>
+            <label for="skill-progress">Progress (%)</label>
+            <input id="skill-progress" name="progress" type="number" min="0" max="100" value="25" required />
+          </div>
+        </div>
+        <label for="skill-goal">Connected goal</label>
+        <select id="skill-goal" name="goalId"></select>
+        <label for="skill-next">Next practice activity</label>
+        <input id="skill-next" name="nextActivity" placeholder="e.g. Build a responsive portfolio section." required maxlength="120" />
+        <div class="dialog-actions">
+          <button class="btn-secondary" type="button" data-close-dialog>Cancel</button>
+          <button class="btn-gradient" id="skill-submit-btn" type="submit">Save skill →</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Help & AI Career Coach Dialog -->
+    <dialog class="app-dialog app-dialog-wide" id="help-dialog">
+      <form method="dialog" class="dialog-close-form">
+        <button class="dialog-close" aria-label="Close dialog">×</button>
+      </form>
+      <div class="dialog-kicker">PATHPILOT ASSISTANT</div>
+      <h2>Help & AI Career Coach</h2>
+      <p class="dialog-copy">Get tailored next steps from OpenAI based on your goals and tasks, or jump directly to any workspace action.</p>
+
+      <div class="coach-box">
+        <div class="coach-header">
+          <div>
+            <strong>AI Career Recommendations</strong>
+            <p class="coach-status" id="recommendations-status">Request tailored advice for your current goals and tasks.</p>
+          </div>
+          <button class="btn-gradient btn-compact" id="get-recommendations-button" type="button">✦ Get recommendations</button>
+        </div>
+        <div class="coach-list" id="recommendations-list"></div>
+      </div>
+
+      <div class="shortcuts-help-grid">
+        <div class="shortcut-tip"><strong>Quick capture</strong><span>Use the bottom-right button anytime to log a task.</span></div>
+        <div class="shortcut-tip"><strong>Interactive rows</strong><span>Click a task’s status pill to cycle To do, In progress, and Done.</span></div>
+      </div>
+
+      <div class="dialog-actions">
+        <button class="btn-secondary" type="button" data-close-dialog>Close</button>
+      </div>
+    </dialog>
+
+    <!-- Add Course Grade Dialog -->
+    <dialog class="app-dialog" id="grade-dialog">
+      <form method="dialog" class="dialog-close-form">
+        <button class="dialog-close" aria-label="Close dialog">×</button>
+      </form>
+      <div class="dialog-kicker">ACADEMIC RECORD</div>
+      <h2>Add course grade</h2>
+      <p class="dialog-copy">Record a course, credit hours, and grade in your transcript summary.</p>
+      <form id="grade-form">
+        <label for="grade-course">Course name</label>
+        <input id="grade-course" name="course" placeholder="e.g. Web Application Architecture" required maxlength="70" />
+        <div class="dialog-row">
+          <div>
+            <label for="grade-code">Course code</label>
+            <input id="grade-code" name="code" placeholder="e.g. CS 310" required maxlength="20" />
+          </div>
+          <div>
+            <label for="grade-credits">Credits</label>
+            <input id="grade-credits" name="credits" type="number" min="1" max="6" value="3" required />
+          </div>
+        </div>
+        <div class="dialog-row">
+          <div>
+            <label for="grade-letter">Grade</label>
+            <select id="grade-letter" name="grade">
+              <option value="A">A (4.0)</option>
+              <option value="A-">A- (3.7)</option>
+              <option value="B+">B+ (3.3)</option>
+              <option value="B">B (3.0)</option>
+              <option value="B-">B- (2.7)</option>
+              <option value="C+">C+ (2.3)</option>
+              <option value="C">C (2.0)</option>
+            </select>
+          </div>
+          <div>
+            <label for="grade-status">Status</label>
+            <select id="grade-status" name="status">
+              <option value="Completed">Completed</option>
+              <option value="In progress">In progress</option>
+            </select>
+          </div>
+        </div>
+        <div class="dialog-actions">
+          <button class="btn-secondary" type="button" data-close-dialog>Cancel</button>
+          <button class="btn-gradient" type="submit">Save grade →</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- New Assignment Dialog -->
+    <dialog class="app-dialog" id="assignment-dialog">
+      <form method="dialog" class="dialog-close-form">
+        <button class="dialog-close" aria-label="Close dialog">×</button>
+      </form>
+      <div class="dialog-kicker">COURSEWORK</div>
+      <h2>New assignment</h2>
+      <p class="dialog-copy">Add an assignment with its course, due date, and point value.</p>
+      <form id="assignment-form">
+        <label for="assignment-title">Assignment title</label>
+        <input id="assignment-title" name="title" placeholder="e.g. Interactive Prototype Walkthrough" required maxlength="80" />
+        <label for="assignment-course">Course</label>
+        <input id="assignment-course" name="course" placeholder="e.g. HCI 240 · Interaction Design" required maxlength="60" />
+        <div class="dialog-row">
+          <div>
+            <label for="assignment-due">Due date</label>
+            <input id="assignment-due" name="dueDate" type="date" required />
+          </div>
+          <div>
+            <label for="assignment-points">Points</label>
+            <input id="assignment-points" name="points" type="number" min="5" max="500" value="100" required />
+          </div>
+        </div>
+        <div class="dialog-actions">
+          <button class="btn-secondary" type="button" data-close-dialog>Cancel</button>
+          <button class="btn-gradient" type="submit">Add assignment →</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
